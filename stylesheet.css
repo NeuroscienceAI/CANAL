@@ -223,6 +223,38 @@ li + li {
   font-weight: 700;
 }
 
+
+.event-list {
+  display: grid;
+  gap: 22px;
+}
+
+.event-card {
+  padding: 28px;
+  background: #faf7ff;
+  border: 1px solid #e6dbf3;
+  border-radius: 18px;
+}
+
+.event-card h2 {
+  margin-bottom: 6px;
+}
+
+.event-poster-link {
+  display: block;
+  max-width: 560px;
+  margin-top: 20px;
+}
+
+.event-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  border: 1px solid #e6dbf3;
+}
+
 @media (max-width: 700px) {
   body {
     padding: 10px;
